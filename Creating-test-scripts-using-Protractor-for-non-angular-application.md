@@ -69,3 +69,10 @@ press c to continue to the next webdriver command
 press d to continue to the next debugger statement
 
 press ^C to exit
+
+# Steps to use configure test scripts to use IE Driver 
+* Download IEDriver from the following location(http://selenium-release.storage.googleapis.com/index.html?path=2.42/)
+* Place the downloaded file in 'npm\node_modules\protractor\selenium'(Protractor installation. Default is /AppData/Roaming/npm) ,Unzip and add the to PATH. For ex if you placed the IEDriverServer.exe in d:\ drive, then add d:\ to your PATH.
+* Add the following to conf.js:<br>
+`seleniumArgs: ['-Dwebdriver.ie.driver=node_modules/protractor/selenium/IEDriverServer.exe'] `<br>
+`'browserName': 'internet explorer'`
