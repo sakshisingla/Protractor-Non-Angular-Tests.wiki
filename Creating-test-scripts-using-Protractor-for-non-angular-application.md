@@ -78,15 +78,15 @@ press ^C to exit
 `'browserName': 'internet explorer'`
 
 #Iterate Table rows and columns
-	browser.driver.findElement(by.id('ID')).then(function(table){<br>
-		table.findElement(by.tagName('tbody')).then(function(tbody){<br>
-			tbody.findElements(by.tagName('tr')).then(function(rows){<br>
-				for(i=0; i<rows.length;i++)<br>
-				{<br>
-					rows[i].findElements(by.tagName('td')).then(function(cols){<br>
-						expect(cols[2].getText()).toMatch('ok');<br>
-					});<br>
-				}<br>
-			});<br>
-		});<br>
-	});<br>
+	browser.driver.findElement(by.id('ID')).then(function(table){
+		table.findElement(by.tagName('tbody')).then(function(tbody){
+			tbody.findElements(by.tagName('tr')).then(function(rows){
+				for(i=0; i<rows.length;i++)
+				{
+					rows[i].findElements(by.tagName('td')).then(function(cols){
+						expect(cols[2].getText()).toMatch('ok');
+					});
+				}
+			});
+		});
+	});
