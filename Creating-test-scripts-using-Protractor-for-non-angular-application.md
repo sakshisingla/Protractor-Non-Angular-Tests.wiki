@@ -76,3 +76,18 @@ press ^C to exit
 * Add the following to conf.js:<br>
 `seleniumArgs: ['-Dwebdriver.ie.driver=node_modules/protractor/selenium/IEDriverServer.exe'] `<br>
 `'browserName': 'internet explorer'`
+
+#Iterate Table rows and columns:
+`browser.driver.findElement(by.id('ID')).then(function(table){
+		table.findElement(by.tagName('tbody')).then(function(tbody){
+			browser.pause();
+			tbody.findElements(by.tagName('tr')).then(function(rows){
+				for(i=0; i<rows.length;i++)
+				{
+					rows[i].findElements(by.tagName('td')).then(function(cols){
+						expect(cols[2].getText()).toMatch('ok');
+					});
+				}
+			});
+		});
+	});`
