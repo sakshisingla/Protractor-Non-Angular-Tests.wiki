@@ -30,15 +30,15 @@ Protractor requires the following :
 
 # Introducing Waits in execution
 * Wait for an element to appear on the page and then perform a click:
- `browser.driver.wait(function() { `
-
-                `return browser.driver.findElement(by.id('id')).then(function(elem) {  `
-
-                      `elem.click();`
-
-                       `return true;  });`
-
-               `},timeout_interval);`
+```
+browser.driver.wait(function() {
+     return browser.driver.findElement(by.id('id'))
+              .then(function(elem) {
+                elem.click();
+                return true;
+              });
+  }, timeout_interval);
+```
 
 # Separating data from logic
 
