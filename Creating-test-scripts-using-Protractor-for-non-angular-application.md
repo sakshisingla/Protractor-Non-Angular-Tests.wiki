@@ -20,7 +20,7 @@ Protractor requires the following :
 * Find elements by Id: `browser.driver.findElement(by.id('elem_id'));`
 * Find elements by name: `browser.driver.findElement(by.name('elem_name'));`
 * Find elements by xpath: `browser.driver.findElement(by.xpath('elem_xpath'));`
-* Find elements by css Selector: `browser.driver.findElement(by.css('cssSelector));`
+* Find elements by css Selector: `browser.driver.findElement(by.css('cssSelector'));`
 * Find elements by tag name: `browser.driver.findElement(by.tagName('tagName'));`
 * Find elements by class name:` browser.driver.findElement(by.className('class_name'));`
 
