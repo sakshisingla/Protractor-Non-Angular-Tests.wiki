@@ -77,7 +77,7 @@ press ^C to exit
 `seleniumArgs: ['-Dwebdriver.ie.driver=node_modules/protractor/selenium/IEDriverServer.exe'] `<br>
 `'browserName': 'internet explorer'`
 
-#Iterate Table rows and columns
+# Iterate Table rows and columns
 	browser.driver.findElement(by.id('ID')).then(function(table){
 		table.findElement(by.tagName('tbody')).then(function(tbody){
 			tbody.findElements(by.tagName('tr')).then(function(rows){
