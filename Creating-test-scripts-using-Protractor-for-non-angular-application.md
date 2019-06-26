@@ -1,4 +1,4 @@
-Protractor is majorly used for creating tests for angular application. However, support is available for non-angular pages as well.
+Protractor is primarily used for creating tests for angular application. However, support is available for non-angular pages as well.
 
 Protractor requires the following :
 
